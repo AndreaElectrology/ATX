@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preparing for Your Next Electrolysis Session</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <span class="brand">Electrolysis Care Guide</span>
+    <nav aria-label="Main">
+      <a href="aftercare.html">Aftercare</a>
+      <a href="prepare.html" class="active" aria-current="page">Prepare for Next Session</a>
+      <a href="book.html">Book With Me</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="healing-ring" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(93,127,99,0.25)" stroke-width="1.5"/>
+    <circle cx="100" cy="100" r="62" fill="none" stroke="rgba(189,120,103,0.3)" stroke-width="1.5"/>
+    <circle cx="100" cy="100" r="62" fill="none" stroke="var(--sage)" stroke-width="3"
+      stroke-dasharray="389" stroke-dashoffset="130" stroke-linecap="round" transform="rotate(-90 100 100)"/>
+    <circle cx="100" cy="14" r="4" fill="var(--sage-deep)"/>
+  </svg>
+  <div class="hero-inner">
+    <span class="eyebrow">Session Preparation Guide</span>
+    <h1>Getting ready for your next session</h1>
+    <p class="lede">A few simple steps beforehand help your skin stay calm and make sure the hair is ready for treatment.</p>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section id="health-update">
+    <span class="eyebrow">01 — Your Health History</span>
+    <div class="notice">
+      <span class="dot"></span>
+      <p>Should there be any changes in your health status, please inform your electrologist so the information can be documented on your health form.</p>
+    </div>
+  </section>
+
+  <section id="prep-timeline">
+    <span class="eyebrow">02 — Your Prep Timeline</span>
+    <h2>What to do, and when</h2>
+    <p style="color:var(--ink-soft); max-width:60ch; margin-bottom:4px;">Tap a stage to see what to focus on as your appointment gets closer.</p>
+
+    <div class="timeline-nav" id="prepNav" role="group" aria-label="Preparation timeline stages"></div>
+    <div class="timeline-track"><div class="fill" id="prepFill"></div></div>
+    <div class="stage-panel" id="prepPanel" aria-live="polite"></div>
+  </section>
+
+  <section id="lidocaine">
+    <span class="eyebrow">03 — Lidocaine Protocol</span>
+    <h2>Numbing the area before your session</h2>
+    <div class="card" style="margin-top:20px;">
+      <span class="lido-when">Day of your appointment &middot; 1–2 hours before</span>
+      <ol class="steps">
+        <li><span>Apply a <strong>thick layer</strong> of lidocaine cream to the treatment area.</span></li>
+        <li><span>Cover the area with plastic wrap (like Saran Wrap) to keep it moist and warm.</span></li>
+        <li><span>Let it sit for <strong>at least 60 minutes</strong> before your appointment.</span></li>
+        <li><span>Come to your appointment with the lidocaine and plastic wrap <strong>still on</strong>.</span></li>
+      </ol>
+    </div>
+    <div class="notice" style="margin-top:20px;">
+      <span class="dot"></span>
+      <p><strong>Need lidocaine?</strong> High-potency lidocaine cream is available to purchase from your electrologist.</p>
+    </div>
+  </section>
+
+  <section id="prep-dos-donts">
+    <span class="eyebrow">04 — Before Treatment</span>
+    <h2>Do and don't</h2>
+    <div class="lists">
+      <div class="list-card do">
+        <h3>Do</h3>
+        <ul>
+          <li>Allow 1–3 days of hair growth prior to your treatment.</li>
+          <li>Clip or shave if needed, so the hair is available for removal at your session.</li>
+          <li>Moisturize your skin lightly — nothing heavy.</li>
+          <li>Drink plenty of electrolyte-rich fluids, like water with electrolytes added or coconut water. About 100 oz is ideal.</li>
+          <li>Arrive well-fed, well-hydrated, and relaxed.</li>
+          <li>Wear comfortable clothing that gives easy access to the treatment area.</li>
+        </ul>
+      </div>
+      <div class="list-card dont">
+        <h3>Don't</h3>
+        <ul>
+          <li>Don't tweeze, pluck, or wax visible hairs — hair must be present to be treated.</li>
+          <li>Don't have caffeine, coffee, tea, or colas before treatment — they may increase sensitivity.</li>
+          <li>Skip diuretic drinks, including teas.</li>
+          <li>Avoid alcohol the night before your appointment.</li>
+          <li>Skip makeup on the day of your appointment.</li>
+          <li>Don't sunbathe or tan beforehand — keep the area protected from the sun.</li>
+          <li>Don't shave right before your appointment — allow 1–3 days of growth.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="checklist">
+    <span class="eyebrow">05 — Your Checklist</span>
+    <h2>Ready for your session?</h2>
+    <p style="color:var(--ink-soft); max-width:60ch;">Check things off as you go. Your progress is saved on this device.</p>
+    <div class="card" style="margin-top:20px;">
+      <div class="progress-row">
+        <div class="bar"><i id="checkBar"></i></div>
+        <span class="count" id="checkCount">0 OF 9</span>
+      </div>
+      <ul class="checklist" id="checklist">
+        <li><label><input type="checkbox"><span>Hair has had 1–3 days of growth</span></label></li>
+        <li><label><input type="checkbox"><span>Clipped or shaved if needed (no tweezing, plucking, or waxing)</span></label></li>
+        <li><label><input type="checkbox"><span>Drinking plenty of electrolyte-rich fluids (about 100 oz is ideal)</span></label></li>
+        <li><label><input type="checkbox"><span>Skipped alcohol the night before, and diuretic drinks like tea</span></label></li>
+        <li><label><input type="checkbox"><span>Skipped caffeine, coffee, tea, and colas beforehand</span></label></li>
+        <li><label><input type="checkbox"><span>Skin is lightly moisturized (nothing heavy), with no makeup</span></label></li>
+        <li><label><input type="checkbox"><span>Avoided sun and tanning beforehand</span></label></li>
+        <li><label><input type="checkbox"><span>Well-fed and feeling relaxed</span></label></li>
+        <li><label><input type="checkbox"><span>Any changes in my health are ready to share with my electrologist</span></label></li>
+      </ul>
+      <p class="ready-msg" id="readyMsg" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section style="border-bottom:none; padding-top:8px;">
+  <a class="next-card" href="aftercare.html">
+    <div>
+      <span class="kicker">After your session</span>
+      <h3>Aftercare and healing guide</h3>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+  </section>
+
+</div>
+
+<footer>
+  <div class="signoff">See you soon.</div>
+  Questions about preparing for your session? Reach out to your electrologist any time.
+</footer>
+
+<script>
+  const exfoliants = {
+    label: "Suggested exfoliants",
+    links: [
+      { name: "Cetaphil Extra Gentle Daily Scrub", url: "https://a.co/d/0fDnRz0C" },
+      { name: "DRMTLGY Microdermabrasion Scrub", url: "https://a.co/d/09p4P3ja" }
+    ]
+  };
+  const fluids = {
+    label: "Suggested electrolyte-rich fluids",
+    links: [
+      { name: "Sugar-Free Electrolyte Powder", url: "https://a.co/d/053qzN0r" },
+      { name: "Organic Coconut Water", url: "https://a.co/d/00LSghFn" }
+    ]
+  };
+
+  const prepStages = [
+    {
+      label: "7 Days Before", when: "7 days before", tag: "Skin prep",
+      title: "Start prepping your skin",
+      points: [
+        "Exfoliate the area with a mechanical exfoliant (a scrub)."
+      ],
+      suggestions: [exfoliants]
+    },
+    {
+      label: "1–3 Days Before", when: "1–3 days before", tag: "Hair growth",
+      title: "Let the hair grow in",
+      points: [
+        "Allow 1–3 days of growth so the hair is available for removal at your session.",
+        "If you need to tidy up, clip or shave — never tweeze, pluck, or wax.",
+        "Keep the area out of direct sun, and skip tanning."
+      ]
+    },
+    {
+      label: "Day Before", when: "The day before", tag: "Get ready",
+      title: "Set your skin up for success",
+      points: [
+        "Exfoliate the area again with a mechanical exfoliant (a scrub).",
+        "Drink plenty of electrolyte-rich fluids, like water with electrolytes added or coconut water. About 100 oz is ideal.",
+        "Skip diuretic drinks, including teas, and avoid alcohol the night before.",
+        "Avoid shaving the area — you want those 1–3 days of growth.",
+        "Let your electrologist know if anything has changed with your health so it can go on your health form."
+      ],
+      suggestions: [exfoliants, fluids]
+    },
+    {
+      label: "Day Of", when: "Day of your session", tag: "Treatment day",
+      title: "Keep your body calm",
+      points: [
+        "Moisturize your skin lightly — nothing heavy — and skip the makeup.",
+        "If you're numbing the area, apply lidocaine 1–2 hours before your appointment (see the <a href=\"#lidocaine\">lidocaine protocol</a> below).",
+        "Drink 100 oz of electrolyte-rich fluids, like water with electrolytes added or coconut water.",
+        "Arrive well-fed, well-hydrated, and relaxed.",
+        "Avoid caffeine, coffee, tea, and colas — they may increase sensitivity.",
+        "Wear comfortable clothing that gives easy access to the area."
+      ],
+      suggestions: [fluids]
+    },
+    {
+      label: "At Your Visit", when: "When you arrive", tag: "Appointment",
+      title: "Arrive relaxed and ready",
+      points: [
+        "Come in with clean skin and hair that has had 1–3 days of growth.",
+        "Share any changes in your health status so your health form stays up to date.",
+        "Afterward, follow the aftercare guide for the best recovery."
+      ]
+    }
+  ];
+
+  const prepNav = document.getElementById('prepNav');
+  const prepPanel = document.getElementById('prepPanel');
+  const prepFill = document.getElementById('prepFill');
+
+  prepStages.forEach((s, i) => {
+    const btn = document.createElement('button');
+    btn.textContent = s.label;
+    btn.setAttribute('aria-pressed', 'false');
+    btn.addEventListener('click', () => showPrep(i));
+    prepNav.appendChild(btn);
+  });
+
+  function showPrep(i) {
+    [...prepNav.children].forEach((b, idx) => {
+      b.classList.toggle('active', idx === i);
+      b.setAttribute('aria-pressed', idx === i ? 'true' : 'false');
+    });
+    prepFill.style.width = `${((i + 1) / prepStages.length) * 100}%`;
+    const s = prepStages[i];
+    prepPanel.innerHTML = `
+      <span class="when">${s.when}</span>
+      <span class="tag">${s.tag}</span>
+      <h3>${s.title}</h3>
+      <ul>${s.points.map(p => `<li>${p}</li>`).join('')}</ul>
+      ${(s.suggestions || []).map(g => `
+        <div class="suggest">
+          <span class="s-label">${g.label}</span>
+          <div class="s-links">${g.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${l.name} <span aria-hidden="true">↗</span></a>`).join('')}</div>
+        </div>`).join('')}
+    `;
+  }
+  showPrep(0);
+
+  /* checklist */
+  const boxes = [...document.querySelectorAll('#checklist input')];
+  const bar = document.getElementById('checkBar');
+  const count = document.getElementById('checkCount');
+  const msg = document.getElementById('readyMsg');
+  const KEY = 'electrolysis-prep-checklist-v2';
+
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(boxes.map(b => b.checked))); } catch (e) {}
+  }
+  function load() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+      boxes.forEach((b, i) => b.checked = !!saved[i]);
+    } catch (e) {}
+  }
+  function update() {
+    const n = boxes.filter(b => b.checked).length;
+    bar.style.width = `${(n / boxes.length) * 100}%`;
+    count.textContent = `${n} OF ${boxes.length}`;
+    msg.textContent = n === boxes.length ? "You're all set — see you at your session." : "";
+  }
+  boxes.forEach(b => b.addEventListener('change', () => { save(); update(); }));
+  load(); update();
+</script>
+
+</body>
+</html>
