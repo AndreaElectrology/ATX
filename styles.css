@@ -403,3 +403,8 @@
   .practice .card{background:rgba(255,255,255,0.62); border:1px solid rgba(255,255,255,0.85); box-shadow:0 10px 36px rgba(60,120,165,0.12);}
   .practice h3{font-size:1.15rem;}
   .practice p{margin:0; color:var(--ink-soft);}
+
+
+  .concern-panel a{color:var(--sage-deep); font-weight:600; text-underline-offset:3px;}
+  .concern-panel a:hover{color:var(--ink);}
+  .concern-panel a:focus-visible{outline:2px solid var(--sage-deep); outline-offset:2px; border-radius:4px;}
